@@ -5,7 +5,7 @@
 > **Student-to-student work marketplace for college students in India**
 
 > ⚠️ **Note:** This repository is a **showcase only**. The source code is **private**. 
-> Feel free to explore the live demo above. For collaboration or code access inquiries, reach out via [your email / LinkedIn].
+> Feel free to explore the live demo above. For collaboration or code access inquiries, reach out via kisycoless@gmail.com / LinkedIn\\].
 
 CampusHelp is a peer-to-peer platform where college students can post tasks (PPTs, project reports, design work, coding help) and get help from verified peers at student-friendly prices. Built with **Next.js, Supabase, and Tailwind CSS**.
 
